@@ -2,7 +2,6 @@
 /Users/mac/Desktop/前端学习/Vue/Vue项目拆封/Dormitory/backend/src/main/java/com/example/dormitory/common/Constants.java
 /Users/mac/Desktop/前端学习/Vue/Vue项目拆封/Dormitory/backend/src/main/java/com/example/dormitory/common/ResponseResult.java
 /Users/mac/Desktop/前端学习/Vue/Vue项目拆封/Dormitory/backend/src/main/java/com/example/dormitory/config/CorsConfig.java
-/Users/mac/Desktop/前端学习/Vue/Vue项目拆封/Dormitory/backend/src/main/java/com/example/dormitory/config/DataInitializer.java
 /Users/mac/Desktop/前端学习/Vue/Vue项目拆封/Dormitory/backend/src/main/java/com/example/dormitory/controller/base/LoginController.java
 /Users/mac/Desktop/前端学习/Vue/Vue项目拆封/Dormitory/backend/src/main/java/com/example/dormitory/entity/Admin.java
 /Users/mac/Desktop/前端学习/Vue/Vue项目拆封/Dormitory/backend/src/main/java/com/example/dormitory/entity/Student.java
